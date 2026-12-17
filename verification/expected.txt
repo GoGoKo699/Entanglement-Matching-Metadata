@@ -1,0 +1,35 @@
+Exact rising-factorial cycle checks: 35
+Flag stochastic   n=2 d=2 B=1 K= 1 z= 4: PT norm 2.50000000 <= 3.16227766
+Flag stochastic   n=2 d=2 B=1 K= 2 z= 7: PT norm 2.64355940 <= 4.00000000
+Flag stochastic   n=2 d=2 B=1 K= 5 z= 7: PT norm 2.66975355 <= 4.00000000
+Flag full+empty   n=2 d=2 B=1 K= 3 z= 4: PT norm 4.00000000 <= 4.00000000
+Flag stochastic   n=3 d=2 B=1 K= 1 z= 4: PT norm 3.00000000 <= 4.47213595
+Flag stochastic   n=3 d=2 B=1 K= 2 z= 7: PT norm 3.39424951 <= 6.20399101
+Flag stochastic   n=3 d=2 B=1 K= 5 z= 7: PT norm 3.86296208 <= 8.00000000
+Flag full+empty   n=3 d=2 B=1 K= 7 z= 4: PT norm 8.00000000 <= 8.00000000
+Flag stochastic   n=4 d=2 B=1 K= 1 z= 4: PT norm 3.37500000 <= 5.91607978
+Flag stochastic   n=4 d=2 B=1 K= 2 z= 7: PT norm 4.02728552 <= 8.59845160
+Flag stochastic   n=4 d=2 B=1 K= 5 z= 7: PT norm 4.25041348 <= 11.91706593
+Flag stochastic   n=2 d=3 B=1 K= 1 z= 9: PT norm 5.00000000 <= 6.70820393
+Flag stochastic   n=2 d=3 B=1 K= 2 z=12: PT norm 5.34279724 <= 9.00000000
+Flag stochastic   n=2 d=3 B=1 K= 5 z=12: PT norm 5.77631889 <= 9.00000000
+Flag full+empty   n=2 d=3 B=1 K= 3 z= 9: PT norm 9.00000000 <= 9.00000000
+Flag joint-random n=2 d=2 B=2 K= 3 z= 6: PT norm 8.63964027 <= 16.00000000
+Flag joint-parity n=2 d=2 B=2 K= 2 z= 6: PT norm 8.50000000 <= 13.78677826
+Flag correlated   n=2 d=2 B=2 K= 3 z= 6: PT norm 10.86070249 <= 16.00000000
+Flag/Choi models: 18; additional exact block-product moments: 2
+Falling-factorial label/routing cases: 35 (46232 permutation/prefix checks); state factorization: 1
+Numerical evaluation of analytic bounds (d=2; n up to 10^8):
+n          fraction lower/upper    linear coefficient lower/upper    log2 F/n upper
+      100  0.340000/0.642474         1.461648/3.537266                   -0.057526
+    10000  0.349900/0.500444         1.498854/2.631533                   -0.199556
+  1000000  0.349999/0.450343         1.499990/2.285835                   -0.249657
+100000000  0.350000/0.425257         1.500000/2.108859                   -0.274743
+Zero-flag closed-form moment checks: 4
+Zero-flag qubit spin normalization, moment and Jensen checks: 50
+Subextensive bound evaluation (coefficient normalized by b/log2 n, d=2):
+n=  1000000 near-extensive 0.997766/5.324966
+n=  1000000 polynomial     0.996578/7.225044
+n=100000000 near-extensive 0.999825/3.214760
+n=100000000 polynomial     0.999236/5.339131
+PASS: all deterministic finite identities, inequalities, and bound evaluations
