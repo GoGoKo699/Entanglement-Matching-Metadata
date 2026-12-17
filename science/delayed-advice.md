@@ -45,7 +45,7 @@ The displayed upper bounds in the last two columns are rounded upwards. The zero
 For a cell $`C`$, conditional on an actual deterministic advice flag, the hidden-association state of our original model is the normalized mixture of the already formed pairing states indexed by that cell. Its purity is
 
 ```math
-\operatorname{Tr}(\rho_C^2)
+\mathrm{Tr}(\rho_C^2)
 =\frac{1}{|C|^2}\sum_{\pi,\sigma\in C}|G_{\pi,\sigma}|^2.
 ```
 
