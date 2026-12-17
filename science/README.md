@@ -1,0 +1,19 @@
+# Scientific account
+
+The project separates the *presence* of physical Bell links from the usable entanglement when their matching is hidden by an independently resampled permutation.
+
+## Read the argument
+
+1. [Model](model.md) — precisely what the helper knows, the hard alphabet budget, the all-trial overlap and the collective LOCC endpoint.
+2. [Converse](converse.md) — finite relative-permutation moments, a conditional-purity bound and a partial-transpose strong converse.
+3. [Achievability](achievability.md) — exact routing of identified slots, sharp macroscopic and linear-bit rate laws, and the established zero-message baseline.
+4. [Refinements](refinements.md) — intermediate and low budgets, alternate entropy accounting and nonuniform priors.
+5. [Interpretation and limitations](interpretation.md) — what the model says about metadata, and what it does not say about network design.
+
+The core finite inequality is analytic and dimension-explicit. The asymptotic proofs concern fixed local dimension; no claim is made to have solved the finite optimal encoding/decoding problem. [Related work](../references/RELATED_WORK.md) distinguishes the new finite-metadata question from the inherited zero-label result.
+
+## Reproduce and study
+
+- [Verification](../verification/README.md) — independent finite identities, explicit small density matrices and routing checks.
+- [Learning](../learning/README.md) — textbook anchor, worked example and learning milestones.
+- [Repository overview](../README.md).

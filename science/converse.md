@@ -91,7 +91,7 @@ The posterior density bound from step 2 therefore gives
 \sum_k q_m(k) z^{c(k)}\leq\frac{C_n(z)^B}{p_m}.
 ```
 
-For $`z\geq d^2`$, let $`a=2\log_z d`$, so $`0<a\leq1`$. Concavity of $`x^a`$ on the positive half-line yields
+For $`z\geq d^2`$, let $`a=2\log_z d`$, so $`0\lt a\leq1`$. Concavity of $`x^a`$ on the positive half-line yields
 
 ```math
 \begin{aligned}

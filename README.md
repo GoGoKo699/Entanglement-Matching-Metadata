@@ -12,7 +12,7 @@ With $`D_n(b)`$ the recoverable ebits per batch in the many-batch, vanishing-err
 \frac{D_n(b)}{n\log_2 d}\longrightarrow\alpha.
 ```
 
-In particular, when $`b=cn+o(n)`$ for fixed $`c>0`$,
+In particular, when $`b=cn+o(n)`$ for fixed $`c\gt 0`$,
 
 ```math
 D_n(b)=(c+o(1))\frac{n\log_2 d}{\log_2 n}.
@@ -21,8 +21,10 @@ D_n(b)=(c+o(1))\frac{n\log_2 d}{\log_2 n}.
 This is an information-theoretic limitation, not an assumption that the endpoints must decode individual identifiers. A finite all-trial singlet-overlap converse holds for every stochastic helper encoder, unlimited endpoint LOCC, and joint processing across $`B`$ independently matched batches:
 
 ```math
-F\leq\min\left\{1,\frac{[K_B C_n(z)^B]^{\log_z d}}{L}\right\},
-\qquad C_n(z)=\prod_{j=0}^{n-1}\frac{z+j}{j+1},\quad z\geq d^2.
+\begin{aligned}
+F&\leq\min\left\{1,\frac{[K_B C_n(z)^B]^{\log_z d}}{L}\right\},\\
+C_n(z)&=\prod_{j=0}^{n-1}\frac{z+j}{j+1},\quad z\geq d^2.
+\end{aligned}
 ```
 
 Here $`K_B`$ is the maximum flag alphabet size and $`L`$ the output Schmidt dimension. The bound follows from relative-permutation cycle moments and partial-transpose norm monotonicity. Revealing only the mates of selected slots achieves the leading asymptotic rates. The zero-metadata Schur–Weyl endpoint is established prior work, not a novelty claim.

@@ -66,17 +66,17 @@ The resulting entanglement-rate bound is
 
 On the other hand, choose $`k=\min\{n,\lfloor b_n/\log_2 n\rfloor\}`$ for $`n\geq2`$, which fits the budget by the partial-identifier construction. The recovered fraction is at least $`k/n`$, tending to $`\alpha`$. The limiting lower and upper bounds match.
 
-There is also a macroscopic **strong converse**. If target dimensions $`L=L_{n,B}`$ satisfy $`\log_2 L_{n,B}\geq\beta nB\log_2 d`$ for fixed $`\beta>\alpha`$, then uniformly in the choice of positive integer $`B`$,
+There is also a macroscopic **strong converse**. If target dimensions $`L=L_{n,B}`$ satisfy $`\log_2 L_{n,B}\geq\beta nB\log_2 d`$ for fixed $`\beta\gt \alpha`$, then uniformly in the choice of positive integer $`B`$,
 
 ```math
 F^*\leq d^{-nB[\beta-b_n/(n\log_2 n)-2/\log_2 n]}.
 ```
 
-The coefficient in square brackets tends to $`\beta-\alpha>0`$. Requesting any larger fixed entanglement fraction has exponentially small all-trial fidelity, even when the independent batches are decoded jointly. Conversely, all fractions strictly below $`\alpha`$ are achievable exactly for large enough $`n`$ by revealing an explicit portion of the matching. At the boundary this determines the limiting fraction, not every subleading finite-size correction.
+The coefficient in square brackets tends to $`\beta-\alpha\gt 0`$. Requesting any larger fixed entanglement fraction has exponentially small all-trial fidelity, even when the independent batches are decoded jointly. Conversely, all fractions strictly below $`\alpha`$ are achievable exactly for large enough $`n`$ by revealing an explicit portion of the matching. At the boundary this determines the limiting fraction, not every subleading finite-size correction.
 
 ## Refinement: a linear number of classical bits
 
-The macroscopic theorem already says that a linear metadata budget recovers a vanishing fraction of the supplied entanglement. One can be substantially more precise. For fixed $`c>0`$ and
+The macroscopic theorem already says that a linear metadata budget recovers a vanishing fraction of the supplied entanglement. One can be substantially more precise. For fixed $`c\gt 0`$ and
 
 ```math
 b_n=cn+o(n),
@@ -113,43 +113,17 @@ D_n(b_n)\leq
 =(c+o(1))\frac{n\log_2 d}{\log_2 n}.
 ```
 
-This matches the construction. Moreover, if a target demands $`(c+\delta)nB\log_2 d/\log_2 n`$ ebits for fixed $`\delta>0`$, the same finite fidelity inequality yields, uniformly over $`B\geq1`$,
+This matches the construction. Moreover, if a target demands $`(c+\delta)nB\log_2 d/\log_2 n`$ ebits for fixed $`\delta\gt 0`$, the same finite fidelity inequality yields, uniformly over $`B\geq1`$,
 
 ```math
 F^*\leq d^{-(\delta-o(1))nB/\log_2 n}.
 ```
 
-Thus the linear-budget refinement is a sharp leading law and a corresponding fidelity strong converse, rather than just an order-of-growth upper bound. It requires **fixed positive** $`c`$ and fixed $`d`$; extending the relative-error formula down to $`b_n=o(n)`$, including $`b_n=0`$, would require a different argument. The finite converse and explicit construction remain valid there, without an assertion of exact optimality at every finite budget.
+Thus the linear-budget refinement is a sharp leading law and a corresponding fidelity strong converse, rather than just an order-of-growth upper bound. It requires **fixed positive** $`c`$ and fixed $`d`$. The [intermediate-budget bounds](refinements.md#budgets-below-the-leading-matching-scale) extend the leading law to many sublinear budgets; the exact coefficient at polynomially sublinear budgets is still open. The finite converse and explicit construction apply throughout.
 
 ## The established zero-metadata endpoint
 
-Eisert, Felbinger, Papadopoulos, Plenio and Wilkens, [*Classical Information and Distillable Entanglement*, Phys. Rev. Lett. 84, 1611 (2000)](https://doi.org/10.1103/PhysRevLett.84.1611), analyzed the fully lost ordering record and exactly computed the distillable entanglement for even numbers of qubit pairs, including the maximally entangled case. Their result is the zero-flag comparison, not a newly claimed result here.
-
-For context, the corresponding formula for maximally entangled qudit supplies follows directly from Schur–Weyl decomposition. Write Alice's and Bob's local tensor powers as
-
-```math
-(\mathbb{C}^d)^{\otimes n}=\bigoplus_\lambda V_\lambda\otimes W_\lambda,
-\qquad f_\lambda=\dim V_\lambda,\quad m_\lambda=\dim W_\lambda,
-```
-
-where permutations act irreducibly on $`V_\lambda`$ and trivially on the multiplicity space $`W_\lambda`$. The allowed partitions $`\lambda`$ of $`n`$ have at most $`d`$ rows. The fully averaged permutation state is a locally distinguishable direct sum of blocks
-
-```math
-\overline{\rho}=\bigoplus_\lambda p_\lambda
-\left(\frac{I_{V_{\lambda,A}}}{f_\lambda}\otimes
-\frac{I_{V_{\lambda,B}}}{f_\lambda}\otimes\Phi_{m_\lambda}\right),
-\qquad p_\lambda=\frac{f_\lambda m_\lambda}{d^n}.
-```
-
-Here $`\Phi_{m_\lambda}`$ denotes the normalized maximally entangled projector on the two multiplicity spaces. The formula follows by using conjugate Schur bases for a maximally entangled input, then twirling Bob's representation space: Schur's lemma removes inter-irrep coherences and replaces the entangled irrep factor by a product of maximally mixed factors. The multiplicity entanglement is untouched.
-
-The two endpoints can measure the common local block label, discard the irrep part and retain the maximally entangled multiplicity state. For independent batches, typical block sequences yield asymptotic rate $`\sum_\lambda p_\lambda\log_2 m_\lambda`$. Matching optimality follows from the relative entropy of entanglement: in each locally orthogonal block replace $`\Phi_{m_\lambda}`$ by its dephased product-basis correlation; the resulting separable state has relative entropy distance exactly $`\sum_\lambda p_\lambda\log_2 m_\lambda`$. Applying this bound to products also bounds regularized LOCC distillation. Thus
-
-```math
-D_n(0)=\sum_\lambda p_\lambda\log_2 m_\lambda.
-```
-
-For $`d=2`$, $`m_\lambda=2j+1`$ in spin-$`j`$ notation, recovering the earlier qubit formula. For fixed $`d`$, the multiplicities have at most polynomial growth by the Weyl dimension formula, giving $`D_n(0)=O(\log n)`$. This formula explains why entanglement need not be *entirely* lost when the matching record is erased. The new resource question does not replace that conclusion: it interpolates between the zero-record case and exact recovery by quantifying what arbitrary bounded-size matching metadata can accomplish.
+Eisert, Felbinger, Papadopoulos, Plenio and Wilkens, [*Classical Information and Distillable Entanglement*, Phys. Rev. Lett. 84, 1611 (2000)](https://doi.org/10.1103/PhysRevLett.84.1611), computed the distillable entanglement for a fully lost ordering record on an even number of qubit pairs. The [zero-metadata baseline](refinements.md#the-inherited-zero-metadata-baseline) recovers the established result and its fixed-qudit formulation from Schur–Weyl decomposition. No priority is claimed for this endpoint.
 
 ## Interpretation
 

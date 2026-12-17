@@ -1,0 +1,22 @@
+# Entanglement Matching Metadata
+
+> Information-theoretic limits on usable Bell entanglement with an unknown fresh random matching and a hard helper-metadata budget. The theorem allows stochastic one-way encoders and arbitrary collective LOCC with an unconditional singlet-overlap score.
+
+## Scientific account
+
+- [Overview](README.md): principal finite and asymptotic results.
+- [Model](science/model.md): assumptions and resource accounting.
+- [Converse](science/converse.md): finite all-trial bound, proof using relative permutation cycles and partial transpose.
+- [Achievability](science/achievability.md): explicit partial identifier protocol and matching leading laws.
+- [Refinements](science/refinements.md): intermediate and small budgets, entropy and prior variants.
+- [Interpretation](science/interpretation.md): applicability and open questions.
+- [Related work](references/RELATED_WORK.md): scope of prior results and novelty qualification.
+- [Bibliography](references/references.bib): bibliographic records.
+
+## Reproduction
+
+- [Verification instructions](verification/README.md)
+- [Finite checks](verification/verify.py)
+- [Learning route](learning/README.md)
+
+Read the model before extrapolating. The hard-alphabet theorem is not an average-message-length strong converse; fresh random matchings, absence of auxiliary correlations, and all-trial scoring are essential. The zero-metadata endpoint is established prior work. The exact intermediate-budget coefficient for budgets growing as a fixed power of n strictly below one is not established.
