@@ -9,6 +9,7 @@ How can imperfect classical knowledge of a set of **perfect quantum links** limi
 3. [Bridge and worked example](BRIDGE.md): a four-pair example, the proof mechanism, and what the asymptotic law does and does not mean.
 4. [Scientific account](../science/README.md), beginning with the [exact model](../science/model.md), [converse](../science/converse.md), [achievability](../science/achievability.md), and [refinements](../science/refinements.md): the full derivations.
 5. [Interpretation](../science/interpretation.md) and [related work](../references/RELATED_WORK.md): physical scope and attribution.
+6. [Sister comparison](../science/delayed-advice.md): use the same permutation overlap geometry to price one-bit advance advice before a hub's memory cut, without confusing that problem with hidden-association distillation.
 
 The book is the single educational anchor. The cycle-moment argument and metadata resource law are developed in the scientific account, not attributed to the book. No prior course completion or personal learning record is assumed.
 

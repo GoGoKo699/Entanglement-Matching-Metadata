@@ -9,6 +9,7 @@ From the repository root, with Python 3.11 or later:
 ```bash
 python -m pip install -r verification/requirements.txt
 OPENBLAS_NUM_THREADS=1 python verification/verify.py
+OPENBLAS_NUM_THREADS=1 python verification/verify_advice.py
 python verification/check_navigation.py
 ```
 
@@ -27,5 +28,7 @@ The seeded suite uses NumPy and Python's exact rational arithmetic. The recorded
 | Finite-size bound evaluation | Uses logarithms of rising/falling factorials rather than huge simulated quantum states at sizes from 100 to 100 million, and checks both integral and harmonic bounds on the cycle moment. Reports the achievable and converse estimates in the extensive, linear and two subextensive regimes, and a normalized log-fidelity upper bound for an excessive demand. |
 
 For the last row, the extensive budget is the integer part of 0.35 times the leading matching-description scale, and the demanded recoverable fraction is 0.70. The linear budget is the integer part of 1.5 times the block size. The two displayed normalization conventions differ: in the extensive case the values are fractions of the original entanglement, in the linear case they are coefficients of the block size divided by its base-two logarithm (expressed for qubits). These are evaluations of proven finite estimates, not measured optimal rates. Their gaps can stay substantial at very large finite sizes. The known zero-flag qubit spin weights are additionally checked for normalization, the total-spin moment, and the Jensen upper bound for one through fifty slots (both odd and even sizes). These checks are not a rederivation of the known exact zero-metadata distillation formula.
+
+The sister-specific [finite advice check](verify_advice.py) constructs all six three-slot Bell vectors, checks the parity-dependent Gram matrix, enumerates all 32 unordered binary advice partitions and compares exact zero-qubit spectral scores with the raw one-qubit operator-majorization bounds. For a specific edge test, it also calculates the conditional purity of the actual hidden-association input mixtures and their flag average. These checks distinguish two objectives using the same geometry; the refined one-qubit converses and attaining protocols are analytical, not certified by this enumeration. See [the comparison](../science/delayed-advice.md).
 
 The [local navigation check](check_navigation.py) validates repository-relative Markdown destinations, heading and explicit anchors, common relative-path/fragment encodings, and source line-anchor ranges. It skips external URIs and fenced code. Its self-test intentionally checks duplicate headings, encoded spaces, nested parentheses, explicit anchors and missing targets. It is not a substitute for inspecting the final hosted GitHub rendering or external references.

@@ -12,6 +12,10 @@ The project separates the *presence* of physical Bell links from the usable enta
 
 The core finite inequality is analytic and dimension-explicit. The asymptotic proofs concern fixed local dimension; no claim is made to have solved the finite optimal encoding/decoding problem. [Related work](../references/RELATED_WORK.md) distinguishes the new finite-metadata question from the inherited zero-label result.
 
+## Sister comparison
+
+[One-bit advice before a delayed matching demand](delayed-advice.md) uses the same permutation overlap geometry for a different operational task. It explains the 32 advice partitions, the finite zero-qubit optimum, the restricted one-qubit optimum and the unrestricted gap, with full routing proofs linked at their authoritative home.
+
 ## Reproduce and study
 
 - [Verification](../verification/README.md) — independent finite identities, explicit small density matrices and routing checks.

@@ -18,4 +18,5 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r verification/requirements.txt
       - run: python verification/verify.py
+      - run: python verification/verify_advice.py
       - run: python verification/check_navigation.py

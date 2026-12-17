@@ -113,4 +113,12 @@ If the same hidden matching persists across many prepared blocks, the endpoints 
 
 The main transferable scientific lesson is that classical information specifying how a physical quantum state was distributed need not be a small bookkeeping correction. Even with perfect entangled links and unconstrained endpoint processing, the entropy-sized metadata cost can determine whether extensive usable entanglement is present.
 
+## 6. Compare a future demand with a hidden past association
+
+Consider the six permutations of three slots. A binary question about whether the last Alice slot has a specified Bob mate partitions them into two requests and four requests. In our original problem the corresponding Bell states are already physically supplied, so each cell defines a hidden-mixture state. In the sister problem the same vectors are future *targets*, and the hub can condition its compression on the bit. The whole request arrives only after the memory cut.
+
+Compute the two conditional purities of the hidden input (5/8 and 25/64), then calculate the largest eigenvalue of each canonical target Gram matrix (3/2 and 9/4). Dividing the *sum* of those eigenvalues by six gives the exact delayed zero-qubit score, 5/8. The weighted hidden-input purity is instead 15/32. These different objective functions illustrate why the finite optimal routing fidelity is not a distillable-entanglement formula.
+
+A one-qubit routing construction improves the score to about 0.711294492; exactness holds for binary projective readout and Pauli corrections, while a general-measurement and general-individual-unitary upper bound leaves a nonzero gap. Read the [comparison and linked routing proof](../science/delayed-advice.md) and run the finite geometry check from the [reproduction guide](../verification/README.md).
+
 [Learning route](README.md) · [Milestones](MILESTONES.md) · [Interpretation](../science/interpretation.md)
