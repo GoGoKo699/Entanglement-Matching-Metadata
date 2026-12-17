@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: 00e1a08b74e36804a92ae68302f679515567ff71
+      CAPTURE_REVISION: a72c553246cf1da6dcd2193c4b3194f93334dfbe
       HELPER_REVISION: fb20800123a228c2c8f14cd4a96f6340a5fef189
     steps:
       - name: Check out exact proposed scientific source
@@ -31,7 +31,7 @@ jobs:
       - name: Verify exact science and matching public helper objects
         run: |
           test "$(git -C checked-source rev-parse HEAD)" = "$CAPTURE_REVISION"
-          test "$(git -C checked-source rev-parse HEAD^{tree})" = 48dfd26eb2b6a4f79d081fe7a3be43a854b79f56
+          test "$(git -C checked-source rev-parse HEAD^{tree})" = 1c4e5b35734cc9d19f3877dfd09ea65e5b75ac48
           test "$(git -C public-helpers rev-parse HEAD)" = "$HELPER_REVISION"
           test "$(git -C public-helpers hash-object verification/hosted_math/capture_hosted_math.cjs)" = e8d2c87b345b1c94c11e01b8661f92e4abf8d97d
           test "$(git -C public-helpers hash-object verification/hosted_math/probe_hosted_math.cjs)" = f83ea9da799bee0b53bd5c57315ae2b4b2d9de43
