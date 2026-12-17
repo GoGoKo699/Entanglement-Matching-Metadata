@@ -130,7 +130,7 @@ p_j=\frac{(2j+1)^2}{2^n(n/2+j+1)}\binom{n}{n/2-j},
 where $`j`$ runs from $`0`$ (even $`n`$) or $`1/2`$ (odd $`n`$) to $`n/2`$ in unit steps. These weights recover the known qubit result. For clarity, the asymptotic order follows by elementary bounds. The maximal binomial probability is $`O(n^{-1/2})`$, so for $`0\lt a\lt 1/2`$,
 
 ```math
-\Pr(j<n^a)=O(n^{3a-3/2})=o(1).
+\Pr(j\lt n^a)=O(n^{3a-3/2})=o(1).
 ```
 
 The zero-tag entanglement is therefore at least $`(a-o(1))\log_2 n`$ for every such $`a`$. The maximally mixed Alice state has mean total spin squared $`\sum_j p_jj(j+1)=3n/4`$. Jensen's inequality gives

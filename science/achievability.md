@@ -48,7 +48,7 @@ Fix $`d\geq2`$ independently of $`n`$. Consider budgets $`b_n\geq0`$ satisfying
 For sufficiently large $`n\geq d^2`$, take the auxiliary parameter $`z=n`$ in the [finite converse](converse.md). The cycle product at this integer is
 
 ```math
-C_n(n)=\binom{2n-1}{n}<4^n.
+C_n(n)=\binom{2n-1}{n}\lt 4^n.
 ```
 
 Hence for every $`B`$ and every joint flag budget $`\log_2 K_B\leq Bb_n`$,

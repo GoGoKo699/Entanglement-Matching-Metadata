@@ -158,7 +158,7 @@ No postselection was used. This proves the finite theorem and, together with the
 The quantitative force of this result extends beyond an entanglement monotone evaluated at the input. Set $`\log_2 K_B\leq Bb`$ and $`\log_2 L_B=BR+o(B)`$. Whenever a value of $`z`$ satisfies
 
 ```math
-R>\frac{\log_2 d}{\log_2 z}[b+\log_2 C_n(z)],
+R\gt \frac{\log_2 d}{\log_2 z}[b+\log_2 C_n(z)],
 ```
 
 the fidelity is exponentially small in $`B`$. Hence allowing more independent batches, joint helper encoding, and arbitrarily complex two-way LOCC cannot evade the rate bound. The [asymptotic consequences and explicit recovery method](achievability.md) follow from particular choices of $`z`$ and simple matching labels.
