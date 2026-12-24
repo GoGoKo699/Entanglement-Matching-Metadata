@@ -45,3 +45,9 @@ The following public scientific accounts pose different resource questions; the 
 | [Quantum-Hidden-Cycle-Filters](https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/tree/cd9237e7f9c37372171dfa3f23f57ad679b0f7ba) | Uses coherent successor/predecessor oracle access to a hidden permutation cycle for spectral filtering. No such oracle is supplied here. |
 
 The literature comparison covers the closest ordering-information result, symmetry/reference-frame models, broadcast/environment assistance, relevant permutation tasks, and the standard entanglement monotones used in the proofs. We have not identified an equivalent partial-message alphabet law in these comparisons; this is not an exhaustive priority certificate. The [bibliography](references.bib) records primary source identifiers.
+
+## Repeated deliveries
+
+[Jones et al.](https://arxiv.org/pdf/quant-ph/0608056) already describe multiple copies per molecule, including the two-molecule calculation in Eqs. (4.13)–(4.14). [Eisert et al.](https://arxiv.org/pdf/quant-ph/9907021) treat complete loss of order, including nonmaximally entangled pure states. [Bennett et al.](https://arxiv.org/abs/quant-ph/9511030) introduced concentration by Schmidt projection. [Datta and Leditzky](https://arxiv.org/abs/1403.2543) give second-order rates for entanglement conversion with the association known.
+
+The [repeated-link comparison](../science/repeated-links.md) asks what happens when an arbitrary association message must be chosen before the random types are known, and how much is gained by charging a reverse mask to the same budget. Bundling Bell pairs alone is already compatible with the original dimension-dependent moment bound. For fluctuating ranks the additional converse steps are a Shannon bound for arbitrary group posteriors and an entropy bound for random subsets of the hidden permutation. The Gaussian coefficient here measures the value of selecting addresses after concentration.

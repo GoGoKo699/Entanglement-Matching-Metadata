@@ -230,18 +230,18 @@ The map is independent of any learner's progress. Its first 13 milestones assemb
 - **Conceptual connection:** A vanishing normalized rate does not imply zero recoverable ebits in absolute terms.
 - **Source pointers:** [refinements](../science/refinements.md); [related work](../references/RELATED_WORK.md)
 
-### M29 — Stress-testing the assumptions
+### M29 — From fresh matchings to repeated deliveries
 
-- **Central question:** Which changes to the network or message model fall outside the theorem?
-- **Understanding target:** Distinguish hard alphabet and expected-length guarantees, uniform and biased matching, fresh and persistent permutations, and pre-LOCC versus interactive helper assistance. Compare a hidden association with one-bit advice about a later disclosed routing demand; derive the two-cell Gram objective for the latter's zero-qubit case.
+- **Central question:** When can a slot reveal which association to request?
+- **Understanding target:** Derive the rank left by a Schmidt count and compare blind disclosure with a paid type mask. Distinguish hard alphabet and expected-length guarantees, uniform and biased matching, fresh and persistent permutations, and pre-LOCC versus interactive helper assistance. Compare a hidden association with one-bit advice about a later disclosed routing demand; derive the two-cell Gram objective for the latter's zero-qubit case.
 - **Dependencies and story role:** M13, M17, M23, M26–M28; expose where the proof's premises matter.
-- **Conceptual connection:** External labels or learning one persistent matching can supply information not counted in the original model.
-- **Source pointers:** [refinements](../science/refinements.md); [interpretation](../science/interpretation.md); [delayed-advice sister](../science/delayed-advice.md)
+- **Conceptual connection:** The [three-use example](BRIDGE.md#which-mates-should-alice-request) separates the value of a mate from the entanglement in that slot.
+- **Source pointers:** [refinements](../science/refinements.md); [interpretation](../science/interpretation.md); [delayed-advice sister](../science/delayed-advice.md) · [type feedback](../science/repeated-links.md)
 
 ### M30 — The whole scientific story
 
-- **Central question:** What does the theorem establish about the usefulness of perfect but unlabeled quantum links?
-- **Understanding target:** Connect the physical model, posterior cycle moment, finite fidelity converse, matching disclosure, independent blocks and resource boundaries into one causal explanation; credit inherited endpoints without overstating novelty. Explain why the sister's exact projective-Pauli optimum and unrestricted fidelity interval do not determine this project's distillation rate.
+- **Central question:** Why can a limited reply change the yield even though both directions cost bits?
+- **Understanding target:** Reconstruct the prefix entropy bound, its three-slot correction and the Gaussian gain at half budget in the [repeated-link law](../science/repeated-links.md). Connect the physical model, posterior cycle moment, finite fidelity converse, matching disclosure, independent blocks and resource boundaries into one causal explanation; credit inherited endpoints without overstating novelty. Explain why the sister's exact projective-Pauli optimum and unrestricted fidelity interval do not determine this project's distillation rate.
 - **Dependencies and story role:** M14–M29; complete the narrative synthesis.
 - **Conceptual connection:** Metadata is a priced classical control-plane resource that can limit usable entanglement even with ideal quantum links and unrestricted local processing.
 - **Source pointers:** [model](../science/model.md); [interpretation](../science/interpretation.md); [related work](../references/RELATED_WORK.md)

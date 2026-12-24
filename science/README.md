@@ -10,7 +10,9 @@ The project separates the *presence* of physical Bell links from the usable enta
 4. [Refinements](refinements.md) — intermediate and low budgets, alternate entropy accounting and nonuniform priors.
 5. [Interpretation and limitations](interpretation.md) — what the model says about metadata, and what it does not say about network design.
 
-The core finite inequality is analytic and dimension-explicit. The asymptotic proofs concern fixed local dimension; no claim is made to have solved the finite optimal encoding/decoding problem. [Related work](../references/RELATED_WORK.md) distinguishes the new finite-metadata question from the inherited zero-label result.
+6. [Repeated deliveries](repeated-links.md) — compare arbitrary one-way flags with paid requests based on local Schmidt types.
+
+The core finite inequality is analytic and dimension-explicit. The original asymptotics fix the local dimension. The repeated-delivery theorem fixes the per-use Schmidt law and lets the number of uses grow. No claim is made to have solved the finite optimal encoding/decoding problem. [Related work](../references/RELATED_WORK.md) distinguishes the new finite-metadata question from the inherited zero-label result.
 
 ## Sister comparison
 

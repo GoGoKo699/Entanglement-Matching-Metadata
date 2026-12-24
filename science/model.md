@@ -69,3 +69,5 @@ Here $`R`$ is in ebits, not in physical pairs, and the allowed protocols obey th
 This is an information-resource result for a deliberately favorable network model. It neither establishes a universal classical overhead for networks with coordinated ordering nor estimates hardware rates, latency or gate complexity. It instead asks whether collective quantum processing can compensate, even ideally, for a missing association record.
 
 The fixed-dimension asymptotic results in [Achievability](achievability.md) answer precisely this question. The finite bound in [Converse](converse.md) holds for arbitrary $`n,d,B`$.
+
+For a pairing shared by a finite train of deliveries, see [the repeated-link model](repeated-links.md#two-experiments). It holds the pairing fixed within each train, redraws it between trains, and separately prices a return message after measuring Schmidt counts. The exclusions above apply to the original single-delivery problem.

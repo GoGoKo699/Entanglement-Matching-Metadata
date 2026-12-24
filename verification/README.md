@@ -10,6 +10,7 @@ From the repository root, with Python 3.11 or later:
 python -m pip install -r verification/requirements.txt
 OPENBLAS_NUM_THREADS=1 python verification/verify.py
 OPENBLAS_NUM_THREADS=1 python verification/verify_advice.py
+OPENBLAS_NUM_THREADS=1 python verification/verify_repeated.py
 python verification/check_navigation.py
 ```
 
@@ -32,3 +33,7 @@ For the last row, the extensive budget is the integer part of 0.35 times the lea
 The sister-specific [finite advice check](verify_advice.py) constructs all six three-slot Bell vectors, checks the parity-dependent Gram matrix, enumerates all 32 unordered binary advice partitions and compares exact zero-qubit spectral scores with the raw one-qubit operator-majorization bounds. For a specific edge test, it also calculates the conditional purity of the actual hidden-association input mixtures and their flag average. These checks distinguish two objectives using the same geometry; the refined one-qubit converses and attaining protocols are analytical, not certified by this enumeration. See [the comparison](../science/delayed-advice.md).
 
 The [local navigation check](check_navigation.py) validates repository-relative Markdown destinations, heading and explicit anchors, common relative-path/fragment encodings, and source line-anchor ranges. It skips external URIs and fenced code. Its self-test intentionally checks duplicate headings, encoded spaces, nested parentheses, explicit anchors and missing targets. It is not a substitute for inspecting the final hosted GitHub rendering or external references.
+
+## Repeated-link checks
+
+[The repeated-link script](verify_repeated.py) enumerates three-slot parity and finds 0.84375 bit. It diagonalizes two-, three- and four-slot mixtures to test 36 Shannon bounds. It then sums binomial type probabilities for Schmidt weights 0.8 and 0.2. With the mask charged, the scaled difference of the leading formulas at 262144 deliveries is about 0.135861, near the limiting 0.132803. The 0.01 tolerance checks this illustration only. The [rate proof](../science/repeated-links.md) establishes the limits analytically.

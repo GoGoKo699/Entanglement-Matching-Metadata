@@ -13,6 +13,8 @@
 - [Related work](references/RELATED_WORK.md): scope of prior results and novelty qualification.
 - [Bibliography](references/references.bib): bibliographic records.
 
+For repeated links, start with [the two experiments](science/repeated-links.md). One permutation lasts T uses per batch. Compare a blind stochastic flag with a paid slot mask after Schmidt type measurement. The asymptotic coefficient assumes positive information variance and the stated critical scaling. See [the worked example](learning/BRIDGE.md) and [finite checks](verification/verify_repeated.py).
+
 ## Reproduction
 
 - [Verification instructions](verification/README.md)
