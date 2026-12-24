@@ -11,6 +11,8 @@ How can imperfect classical knowledge of a set of **perfect quantum links** limi
 5. [Interpretation](../science/interpretation.md) and [related work](../references/RELATED_WORK.md): physical scope and attribution.
 6. [Sister comparison](../science/delayed-advice.md): use the same permutation overlap geometry to price one-bit advance advice before a hub's memory cut, without confusing that problem with hidden-association distillation.
 
+7. [Repeated links](../science/repeated-links.md) and the [worked request example](BRIDGE.md#which-mates-should-alice-request) explain how a finite period of common pairing changes the value of an address.
+
 The book is the single educational anchor. The cycle-moment argument and metadata resource law are developed in the scientific account, not attributed to the book. No prior course completion or personal learning record is assumed.
 
 [Repository overview](../README.md) · [Reproducibility](../verification/README.md)

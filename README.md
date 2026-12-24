@@ -31,6 +31,19 @@ Here $`K_B`$ is the maximum flag alphabet size and $`L`$ the output Schmidt dime
 
 **Scope.** This isolates missing association records, not the total classical communication of a particular network. No timing, side labels, shared ancillary entanglement, persistent matching, or postselection loopholes are allowed. Fixed-dimension asymptotics do not imply that the exact finite-budget function is known.
 
+## When the same pairing persists
+
+Can one bit from each memory slot tell a helper which links are worth labeling? In the [repeated-delivery experiment](science/repeated-links.md), a uniform pairing lasts for several copies of a known pure state per slot. The parties measure the counts of Schmidt symbols within each slot. Alice requests the mates of selected slots by a binary mask. The helper sends back their addresses.
+
+For nonuniform positive Schmidt weights of entropy $H$, take the number of deliveries nearest to $\log_2 n/(2H)$ and a total budget of $n\log_2 n/2$ bits per batch. **Even after paying for the mask**, the gain over the best helper who sends a message before endpoint processing is
+
+```math
+\left(\frac{\sqrt{V/(2H)}}{2\sqrt{2\pi}}+o(1)\right)
+n\sqrt{\log_2 n}\quad\text{ebits per batch}.
+```
+
+Here $V$ is the variance of the Schmidt self-information in bits squared. The pairing is redrawn between batches. The proof handles joint encoders across batches. The feedback comparison covers requests based on measured types. General interactive assistance remains open.
+
 ## Sister result: advice before delayed routing
 
 The [joint finite study](science/delayed-advice.md) with [Delayed-Entanglement-Routing](https://github.com/GoGoKo699/Delayed-Entanglement-Routing) prices a different classical message: one bit of a *future matching request*, delivered before a hub compresses six labeled links. The entire request is revealed later. With one retained qubit, an edge-test bit achieves whole-product squared fidelity approximately 0.711294492; the achieved value is exactly optimal for binary projective late readout and individual endpoint Pauli corrections. The unrestricted upper bound is 0.730589305 (rounded upwards), leaving a finite gap. Without a retained qubit, one-bit fidelity is exactly 5/8. These are single-instance routing results, not hidden-association distillation rates.
@@ -41,6 +54,8 @@ The [joint finite study](science/delayed-advice.md) with [Delayed-Entanglement-R
 - [Reproducibility](verification/README.md): deterministic checks and how to run them.
 - [Related work](references/RELATED_WORK.md): established endpoints and the new question.
 - [Learning route](learning/README.md): textbook bridge and thirty milestones.
+
+Run the [finite checks](verification/README.md) from the repository root with NumPy installed. The new calculation is `python3 verification/verify_repeated.py`.
 
 ## Purpose
 

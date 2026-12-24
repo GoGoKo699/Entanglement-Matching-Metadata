@@ -122,3 +122,13 @@ Compute the two conditional purities of the hidden input (5/8 and 25/64), then c
 A one-qubit routing construction improves the score to about 0.711294492; exactness holds for binary projective readout and Pauli corrections, while a general-measurement and general-individual-unitary upper bound leaves a nonzero gap. Read the [comparison and linked routing proof](../science/delayed-advice.md) and run the finite geometry check from the [reproduction guide](../verification/README.md).
 
 [Learning route](README.md) · [Milestones](MILESTONES.md) · [Interpretation](../science/interpretation.md)
+
+## Which mates should Alice request?
+
+Use the entropy and pure-state tools of Watrous, Chapters 5 and 6, and the permutation symmetry of Chapter 7. Suppose Alice receives three copies of the same two-level pure link in a slot. She counts ones without reading their positions. The count one preserves a superposition of 001, 010 and 100 with equal amplitudes. Bob obtains the same count on the unknown mate. If Alice and Bob each have several slots of this type, they still do not know the pairing. A count of zero, by contrast, leaves just 000 and no entanglement in that slot.
+
+Imagine two candidate slots with those two outcomes. If the helper can label only one, Alice would prefer the three-dimensional link. A helper that knows only the permutation cannot see these outcomes. Alice can send one selection bit per slot, but that leaves fewer bits for the returning addresses.
+
+For large slots the value of an address saturates. The [Schur decomposition](../science/refinements.md#the-inherited-zero-metadata-baseline) already recovers part of a high-dimensional anonymous link. To see the effect in the leading expression, take 256 slots and log ranks 2, 5 and 7 bits. Half the slot logarithm is 4. The three marginal gains are 2, 4 and 4 bits. The latter two tie because the anonymous yields differ. This illustrates the formula, without asserting exact finite yields.
+
+Read [the repeated-link proof](../science/repeated-links.md) to see why the same ranking survives arbitrary joint helper encodings. The entropy of a randomly selected part of a permutation supplies the converse. The three-slot parity calculation there explains the correction required at finite size.
