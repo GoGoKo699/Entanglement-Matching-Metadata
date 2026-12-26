@@ -71,3 +71,5 @@ This is an information-resource result for a deliberately favorable network mode
 The fixed-dimension asymptotic results in [Achievability](achievability.md) answer precisely this question. The finite bound in [Converse](converse.md) holds for arbitrary $`n,d,B`$.
 
 For a pairing shared by a finite train of deliveries, see [the repeated-link model](repeated-links.md#two-experiments). It holds the pairing fixed within each train, redraws it between trains, and separately prices a return message after measuring Schmidt counts. The exclusions above apply to the original single-delivery problem.
+
+The [noisy matching experiment](noisy.md) changes two assumptions together. Each pair passes through a specified noisy channel and each batch has its own hard message alphabet. The endpoint operations and all-trial overlap stay the same.
