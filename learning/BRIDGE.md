@@ -132,3 +132,11 @@ Imagine two candidate slots with those two outcomes. If the helper can label onl
 For large slots the value of an address saturates. The [Schur decomposition](../science/refinements.md#the-inherited-zero-metadata-baseline) already recovers part of a high-dimensional anonymous link. To see the effect in the leading expression, take 256 slots and log ranks 2, 5 and 7 bits. Half the slot logarithm is 4. The three marginal gains are 2, 4 and 4 bits. The latter two tie because the anonymous yields differ. This illustrates the formula, without asserting exact finite yields.
 
 Read [the repeated-link proof](../science/repeated-links.md) to see why the same ranking survives arbitrary joint helper encodings. The entropy of a randomly selected part of a permutation supplies the converse. The three-slot parity calculation there explains the correction required at finite size.
+
+## One address in sixteen slots
+
+Take sixteen noisy pairs and four possible messages. One rule tells Bob which group of four contains the first partner. Another names slots 1, 2 and 3 individually and uses its last message for every other slot. Both tell the truth. The first answer always narrows the search to four slots. The second provides an identified link in three batches out of sixteen on average.
+
+Keep the whole list in mind. Bob could try to exploit correlations among all sixteen outputs, so counting identified links gives only a lower bound. Watrous Chapters 5 and 6 suggest a different test. Compare the true state to one where a label with the same frequency is independent of the noisy batch. Any protocol with high Bell overlap must distinguish those inputs unless the unannounced state already supplies comparable entanglement.
+
+In [the proof](../science/noisy.md), the centered indicators of individual destinations all belong to the same permutation component. The two-link swap controls its information cost. For more complicated components, many orthogonal functions share a single eigenvalue. A bounded sum of squared eigenvalues then forces that eigenvalue to be small. This is where the symmetries of Chapter 7 enter. The rate comparison is asymptotic. It does not decide which rule is best at sixteen slots.

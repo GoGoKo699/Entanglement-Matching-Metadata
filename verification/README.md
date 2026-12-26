@@ -37,3 +37,9 @@ The [local navigation check](check_navigation.py) validates repository-relative 
 ## Repeated-link checks
 
 [The repeated-link script](verify_repeated.py) enumerates three-slot parity and finds 0.84375 bit. It diagonalizes two-, three- and four-slot mixtures to test 36 Shannon bounds. It then sums binomial type probabilities for Schmidt weights 0.8 and 0.2. With the mask charged, the scaled difference of the leading formulas at 262144 deliveries is about 0.135861, near the limiting 0.132803. The 0.01 tolerance checks this illustration only. The [rate proof](../science/repeated-links.md) establishes the limits analytically.
+
+## Noisy permutation messages
+
+Run `OPENBLAS_NUM_THREADS=1 python3 -B verification/verify_noisy.py` with NumPy. The [script](verify_noisy.py) builds all 24 four-link states from physical errors and wire order. It checks both Gram operators on the five character spaces, all 576 cycle overlaps, one-address domination, stochastic posteriors with rare and unused labels, and tableau dimensions through size 40.
+
+In this example a singleton test and a balanced binary bin both have weighted cost 0.45321658. Their Holevo informations differ, about 0.27917 and 0.30916 bits respectively. These are converse diagnostics. They do not measure the attainable rate. Two swaps and a three-cycle with a fixed point have the same number of cycles but different noisy overlaps. This detects the error of using only the ideal cycle count. See [the proof](../science/noisy.md) for the asymptotic bound.

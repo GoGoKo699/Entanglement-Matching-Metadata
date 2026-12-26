@@ -14,6 +14,10 @@ The project separates the *presence* of physical Bell links from the usable enta
 
 The core finite inequality is analytic and dimension-explicit. The original asymptotics fix the local dimension. The repeated-delivery theorem fixes the per-use Schmidt law and lets the number of uses grow. No claim is made to have solved the finite optimal encoding/decoding problem. [Related work](../references/RELATED_WORK.md) distinguishes the new finite-metadata question from the inherited zero-label result.
 
+## Noisy links with a separate alphabet
+
+[How often can metadata help?](noisy.md) Bound arbitrary stochastic messages using a weighted permutation average. Compare occasional exact addresses with balanced bins and see why joint coding across batches would change the answer.
+
 ## Sister comparison
 
 [One-bit advice before a delayed matching demand](delayed-advice.md) uses the same permutation overlap geometry for a different operational task. It explains the 32 advice partitions, the finite zero-qubit optimum, the restricted one-qubit optimum and the unrestricted gap, with full routing proofs linked at their authoritative home.

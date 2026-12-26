@@ -31,6 +31,12 @@ Here $`K_B`$ is the maximum flag alphabet size and $`L`$ the output Schmidt dime
 
 **Scope.** This isolates missing association records, not the total classical communication of a particular network. No timing, side labels, shared ancillary entanglement, persistent matching, or postselection loopholes are allowed. Fixed-dimension asymptotics do not imply that the exact finite-budget function is known.
 
+## When only a few noisy pairs can be identified
+
+Take unencoded qubit pairs, independent phase flips at $`1/8`$, unflagged maximally mixed replacements at $`1/5`$ and a fresh uniform matching. Give the helper a **separate** alphabet of $`K`$ messages per batch before any processing, without feedback. The [noisy matching theorem](science/noisy.md) gives optimal yield of order $`(K-1)/n`$ for $`2\le K\le n`$, even with stochastic messages and collective two-way distillation.
+
+With $`\lfloor\sqrt n\rfloor`$ messages, occasional exact addresses attain order $`1/\sqrt n`$. [Anonymous Bell Distillation](https://github.com/GoGoKo699/Anonymous-Bell-Distillation) proves that [balanced bins of one address and no message](https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/30cf9121023893fef1c1e2da1fcd3bffef18e7c2/science/addresses.md) both give exponentially small yield. We use that residual bound and control how much any partition of the matching can add.
+
 ## When the same pairing persists
 
 Can one bit from each memory slot tell a helper which links are worth labeling? In the [repeated-delivery experiment](science/repeated-links.md), a uniform pairing lasts for several copies of a known pure state per slot. The parties measure the counts of Schmidt symbols within each slot. Alice requests the mates of selected slots by a binary mask. The helper sends back their addresses.
@@ -55,7 +61,7 @@ The [joint finite study](science/delayed-advice.md) with [Delayed-Entanglement-R
 - [Related work](references/RELATED_WORK.md): established endpoints and the new question.
 - [Learning route](learning/README.md): textbook bridge and thirty milestones.
 
-Run the [finite checks](verification/README.md) from the repository root with NumPy installed. The new calculation is `python3 verification/verify_repeated.py`.
+Run the [finite checks](verification/README.md) from the repository root with NumPy installed. Run `python3 verification/verify_noisy.py` for noisy messages and `python3 verification/verify_repeated.py` for persistent links.
 
 ## Purpose
 

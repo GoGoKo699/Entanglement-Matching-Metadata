@@ -16,3 +16,5 @@ How can imperfect classical knowledge of a set of **perfect quantum links** limi
 The book is the single educational anchor. The cycle-moment argument and metadata resource law are developed in the scientific account, not attributed to the book. No prior course completion or personal learning record is assumed.
 
 [Repository overview](../README.md) · [Reproducibility](../verification/README.md)
+
+For a separate alphabet on noisy links, start at [the sixteen-slot example](BRIDGE.md#one-address-in-sixteen-slots) and then [follow the converse](../science/noisy.md).

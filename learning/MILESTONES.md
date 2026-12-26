@@ -225,9 +225,9 @@ The map is independent of any learner's progress. Its first 13 milestones assemb
 ### M28 — Linear and smaller budgets
 
 - **Central question:** What useful entanglement may remain when the metadata budget is much smaller than n log₂(n)?
-- **Understanding target:** Understand why choosing a smaller moment parameter can improve subextensive bounds, distinguish the sharp linear-budget coefficient from generic finite inequalities, and identify what is inherited about the no-message endpoint.
+- **Understanding target:** Understand why choosing a smaller moment parameter can improve subextensive bounds, distinguish the sharp linear-budget coefficient from generic finite inequalities, and identify what is inherited about the no-message endpoint. For [noisy pairs](../science/noisy.md), explain how a two-link swap bounds all single-address functions and why the unannounced state still has to be charged.
 - **Dependencies and story role:** M19–M20, M24, M27; interpret the low-resource regime.
-- **Conceptual connection:** A vanishing normalized rate does not imply zero recoverable ebits in absolute terms.
+- **Conceptual connection:** Track ebits per batch separately from ebits per link. Compare the [two four-message rules](BRIDGE.md#one-address-in-sixteen-slots) and explain how pooling changes the possible yield.
 - **Source pointers:** [refinements](../science/refinements.md); [related work](../references/RELATED_WORK.md)
 
 ### M29 — From fresh matchings to repeated deliveries
